@@ -1,0 +1,36 @@
+Відео: https://youtu.be/7AS1UeB8beI
+
+Щоб захиститись і замаскуватись під час здійснення кібератак через інтернет, хакеру потрібен VPN.
+
+# Безкоштовний VPN
+
+Відкриваємо командний рядок (термінал) в ОС Kali Linux.
+
+//коментар: завантажити список пакунків, які можна встановити на ОС<br/> 
+`sudo apt-get update`<br/>
+//коментар: це інструмент який нам дозволить додати налаштування для нашого ВПН <br/>
+`sudo apt install gedit`<br/>
+//коментар: встановлюємо OpenVPN <br/>
+`sudo apt install openvpn` <br/>
+// переходимо в спеціальну папку<br/>
+`cd /usr/local/bin`<br/>
+//коментар: далі, нам потрібно створити  файл з скриптом, який буде запускати VPN<br/>
+`sudo gedit autovpn3.sh`<br/>
+//коментар: ставляємо текст скрипта звідси - [англомовна версія](https://en.kali.tools/?p=1227) або [російськомовна версія](https://kali.tools/?p=6362 )<br/>
+//коментар: в рядку №8, змінюємо на наступне<br/>
+`country=$1 # empty for any or JP, KR, US, TH, etc.`<br/>
+//коментар: зберігаємо файл і закриваємо редактор<br/>
+//коментар:кажемо лінуксу, що цей файл можна запускати<br/>
+`sudo chmod +x autovpn3.sh`<br/>
+//коментар: запускаємо<br/>
+`sudo autovpn3.sh`<br/>
+//коментар: шукаємо двобуквений код країни тут  https://en.wikipedia.org/wiki/ISO_3166-2 <br/>
+//коментар: запускаємо ВПН для потрібної країни<br/>
+`sudo autovpn3.sh RU`<br/>
+//коментар: заходимо на www.whatismyipaddress.com і перевіряємо чи ВПН працює
+
+
+# Платний ВПН
+
+[ExpressVPN - мій реферрал лінк](https://www.expressrefer.com/refer-a-friend/30-days-free?referrer_id=60098478&utm_campaign=referrals&utm_medium=copy_link&utm_source=referral_dashboard) або [Windscribe](https://windscribe.com/guides/linux)
+

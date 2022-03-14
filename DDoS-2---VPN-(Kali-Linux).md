@@ -34,3 +34,24 @@
 
 [ExpressVPN - мій реферрал лінк](https://www.expressrefer.com/refer-a-friend/30-days-free?referrer_id=60098478&utm_campaign=referrals&utm_medium=copy_link&utm_source=referral_dashboard) або [Windscribe](https://windscribe.com/guides/linux)
 
+Інструкція для ExpressVPN (також доступна тут: https://www.expressvpn.com/support/vpn-setup/app-for-linux/)
+
+// цією командою ми переходимо у папку яка називається Downloads<br/>
+`cd Downloads (Tab)`<br/>
+// розпаковуємо і встановлюємо завантажений файл (у вас ім'я файлу може бути новіше, тому перевірте)<br/>
+`sudo dpkg -i expressvpn_3.19.0.13-1_amd64.deb` <br/>
+// dpkg - це інструмент, який встановлює програми на лінуксі<br/>
+// -і означає інсталювати<br/>
+// і потім ми вказуємо звідки власне інсталювати програму (тобто де знаходиться файл встановлювач)<br/><br/>
+
+// активуємо програму<br/>
+`expressvpn activate`<br/>
+// тут потрібно буде ввести код активації з вашого облікового запису на сайті expressvpn.com<br/>
+`expressvpn list all`<br/>
+// ця команда покаже нам список усіх доступних VPN серверів в усіх країнах, до яких ми можемо підключитись<br/>
+// вибираємо код тієї країни, через сервер якої ми будемо працювати - наприклад для білорусі код `BY`<br/>
+`expressvpn connect by`<br/>
+//команда щоб побачити статус під’єднання у терміналі<br/>
+`expressvpn status`<br/>
+//команда щоб від'єднатись від VPN<br/>
+`expressvpn disconnect`<br/>

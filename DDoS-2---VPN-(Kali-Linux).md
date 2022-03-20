@@ -29,8 +29,13 @@
 `sudo autovpn3.sh RU`<br/>
 //коментар: заходимо на www.whatismyipaddress.com і перевіряємо чи ВПН працює
 
+# Платний VPN - безкоштовно
 
-# Платний ВПН
+Є можливість скористатися https://nordvpn.com
+
+NordVpn зараз надає безкоштовний vpn для жителів України. Для отримання безкоштовного доступу напишіть їм в чат на сайті або на пошту support@nordvpn.com. Після цього потрібно зробити тест локації (аби пересвідчитись що ви з України).
+
+# Платний VPN
 
 [ExpressVPN - мій реферрал лінк](https://www.expressrefer.com/refer-a-friend/30-days-free?referrer_id=60098478&utm_campaign=referrals&utm_medium=copy_link&utm_source=referral_dashboard) або [Windscribe](https://windscribe.com/guides/linux)
 
